@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-21T17:03:51.298Z",
+  "updatedAt": "2026-12-04T12:33:08.690Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -159,6 +159,16 @@
       "updatedAt": "2026-11-21T17:03:34.587Z",
       "asset": "media/60b9129a-82dc-4f2a-9d2e-90f5c4ef5192.mp4",
       "thumbnail": "media/60b9129a-82dc-4f2a-9d2e-90f5c4ef5192-cover.png"
+    },
+    {
+      "id": "c88800a3-11cf-4f79-9f5e-6243910aed74",
+      "kind": "image",
+      "title": "",
+      "author": "穗々（スズ）",
+      "description": "",
+      "permissionConfirmedAt": "2026-12-04T12:33:05.925Z",
+      "updatedAt": "2026-12-04T12:33:05.925Z",
+      "asset": "media/c88800a3-11cf-4f79-9f5e-6243910aed74.png"
     }
   ]
 }

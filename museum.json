@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-21T17:03:51.299Z",
+  "updatedAt": "2026-12-04T12:33:08.690Z",
   "images": [
     {
       "active": true,
@@ -79,7 +79,12 @@
       "rev": "b354dbcb-8850-41e7-a366-5f86a89623e4:2026-11-21T16:51:10.800Z"
     },
     {
-      "active": false
+      "active": true,
+      "title": "",
+      "author": "穗々（スズ）",
+      "description": "",
+      "vertical": false,
+      "rev": "c88800a3-11cf-4f79-9f5e-6243910aed74:2026-12-04T12:33:05.925Z"
     },
     {
       "active": false
