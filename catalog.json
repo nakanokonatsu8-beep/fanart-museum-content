@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T12:36:32.053Z",
+  "updatedAt": "2026-12-06T01:21:35.049Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -169,6 +169,16 @@
       "permissionConfirmedAt": "2026-12-04T12:33:05.925Z",
       "updatedAt": "2026-12-04T12:33:05.925Z",
       "asset": "media/c88800a3-11cf-4f79-9f5e-6243910aed74.png"
+    },
+    {
+      "id": "b32c048d-9893-4385-8c1b-2871dc82a978",
+      "kind": "image",
+      "title": "",
+      "author": "SoraMEME",
+      "description": "",
+      "permissionConfirmedAt": "2026-12-06T01:21:32.191Z",
+      "updatedAt": "2026-12-06T01:21:32.196Z",
+      "asset": "media/b32c048d-9893-4385-8c1b-2871dc82a978.png"
     }
   ]
 }
