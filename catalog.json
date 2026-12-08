@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T01:21:35.049Z",
+  "updatedAt": "2026-12-08T12:55:36.517Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -179,6 +179,16 @@
       "permissionConfirmedAt": "2026-12-06T01:21:32.191Z",
       "updatedAt": "2026-12-06T01:21:32.196Z",
       "asset": "media/b32c048d-9893-4385-8c1b-2871dc82a978.png"
+    },
+    {
+      "id": "ac5e847a-86aa-4071-b913-7fe8398f5c28",
+      "kind": "image",
+      "title": "",
+      "author": "いのぼん💡🔌",
+      "description": "",
+      "permissionConfirmedAt": "2026-12-08T12:55:34.149Z",
+      "updatedAt": "2026-12-08T12:55:34.150Z",
+      "asset": "media/ac5e847a-86aa-4071-b913-7fe8398f5c28.png"
     }
   ]
 }
