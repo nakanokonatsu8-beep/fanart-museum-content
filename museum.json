@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T13:13:24.081Z",
+  "updatedAt": "2026-12-11T13:14:04.501Z",
   "images": [
     {
       "active": true,
@@ -111,7 +111,12 @@
       "rev": "c2c97e97-d872-460f-a687-a1975109a71b:2026-12-11T13:13:20.722Z"
     },
     {
-      "active": false
+      "active": true,
+      "title": "",
+      "author": "𠃊〇𠃍",
+      "description": "",
+      "vertical": false,
+      "rev": "147d1341-7eae-4730-a75c-78876faf5cc1:2026-12-11T13:14:01.178Z"
     },
     {
       "active": false

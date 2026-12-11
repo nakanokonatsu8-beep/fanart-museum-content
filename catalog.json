@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:13:24.077Z",
+  "updatedAt": "2026-12-11T13:14:04.500Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -199,6 +199,16 @@
       "permissionConfirmedAt": "2026-12-11T13:13:20.717Z",
       "updatedAt": "2026-12-11T13:13:20.722Z",
       "asset": "media/c2c97e97-d872-460f-a687-a1975109a71b.png"
+    },
+    {
+      "id": "147d1341-7eae-4730-a75c-78876faf5cc1",
+      "kind": "image",
+      "title": "",
+      "author": "𠃊〇𠃍",
+      "description": "",
+      "permissionConfirmedAt": "2026-12-11T13:14:01.178Z",
+      "updatedAt": "2026-12-11T13:14:01.178Z",
+      "asset": "media/147d1341-7eae-4730-a75c-78876faf5cc1.png"
     }
   ]
 }
