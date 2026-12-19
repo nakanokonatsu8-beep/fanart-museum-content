@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T17:22:12.366Z",
+  "updatedAt": "2026-12-19T17:23:57.892Z",
   "images": [
     {
       "active": true,
@@ -615,7 +615,12 @@
       "rev": "efcd4ef4-bdde-4d75-8ac8-1b2ff6feb998:2026-12-19T17:14:18.074Z"
     },
     {
-      "active": false
+      "active": true,
+      "title": "",
+      "author": "イオタエイト",
+      "description": "",
+      "vertical": false,
+      "rev": "b5cc5b22-eac6-4194-a79e-6d194008ebc1:2026-12-19T17:23:50.139Z"
     },
     {
       "active": false
