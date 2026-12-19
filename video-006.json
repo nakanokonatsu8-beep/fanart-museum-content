@@ -1,3 +1,11 @@
 {
-  "active": false
+  "active": true,
+  "title": "",
+  "author": "イオタエイト",
+  "description": "",
+  "body": "",
+  "vertical": false,
+  "kind": "video",
+  "asset": "media/efcd4ef4-bdde-4d75-8ac8-1b2ff6feb998.mp4",
+  "thumbnail": "media/efcd4ef4-bdde-4d75-8ac8-1b2ff6feb998-cover.png"
 }
