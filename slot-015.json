@@ -1,3 +1,11 @@
 {
-  "active": false
+  "active": true,
+  "title": "",
+  "author": "イオタエイト",
+  "description": "",
+  "body": "",
+  "vertical": false,
+  "kind": "image",
+  "asset": "media/419f8006-6cfb-4e5d-b854-861536006ab2.png",
+  "thumbnail": ""
 }
