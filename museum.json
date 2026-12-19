@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T17:11:36.714Z",
+  "updatedAt": "2026-12-19T17:12:25.974Z",
   "images": [
     {
       "active": true,
@@ -599,7 +599,12 @@
       "rev": "60b9129a-82dc-4f2a-9d2e-90f5c4ef5192:2026-11-21T17:03:34.587Z"
     },
     {
-      "active": false
+      "active": true,
+      "title": "",
+      "author": "つなの落書き",
+      "description": "",
+      "vertical": false,
+      "rev": "2dcd377e-839f-4866-a3b8-486b7700f05e:2026-12-19T17:12:20.418Z"
     },
     {
       "active": false

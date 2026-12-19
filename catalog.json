@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:11:36.714Z",
+  "updatedAt": "2026-12-19T17:12:25.973Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -219,6 +219,17 @@
       "permissionConfirmedAt": "2026-12-19T17:11:33.456Z",
       "updatedAt": "2026-12-19T17:11:33.456Z",
       "asset": "media/d61595e6-1acf-45fd-a461-74df44322a36.png"
+    },
+    {
+      "id": "2dcd377e-839f-4866-a3b8-486b7700f05e",
+      "kind": "video",
+      "title": "",
+      "author": "つなの落書き",
+      "description": "",
+      "permissionConfirmedAt": "2026-12-19T17:12:20.418Z",
+      "updatedAt": "2026-12-19T17:12:20.418Z",
+      "asset": "media/2dcd377e-839f-4866-a3b8-486b7700f05e.mp4",
+      "thumbnail": "media/2dcd377e-839f-4866-a3b8-486b7700f05e-cover.png"
     }
   ]
 }
