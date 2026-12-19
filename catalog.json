@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:13:36.850Z",
+  "updatedAt": "2026-12-19T17:13:57.453Z",
   "works": [
     {
       "id": "51054c90-0ea4-4722-817e-150e804caecb",
@@ -230,20 +230,6 @@
       "updatedAt": "2026-12-19T17:12:20.418Z",
       "asset": "media/2dcd377e-839f-4866-a3b8-486b7700f05e.mp4",
       "thumbnail": "media/2dcd377e-839f-4866-a3b8-486b7700f05e-cover.png"
-    },
-    {
-      "id": "419f8006-6cfb-4e5d-b854-861536006ab2",
-      "kind": "image",
-      "title": "",
-      "author": "イオタエイト",
-      "description": "",
-      "permissionConfirmedAt": "2026-12-19T17:13:29.760Z",
-      "updatedAt": "2026-12-19T17:13:29.760Z",
-      "asset": "media/419f8006-6cfb-4e5d-b854-861536006ab2.png",
-      "frames": 48,
-      "cols": 7,
-      "rows": 7,
-      "fps": 4.8
     }
   ]
 }

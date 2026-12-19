@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T17:13:36.850Z",
+  "updatedAt": "2026-12-19T17:13:57.453Z",
   "images": [
     {
       "active": true,
@@ -127,16 +127,7 @@
       "rev": "d61595e6-1acf-45fd-a461-74df44322a36:2026-12-19T17:11:33.456Z"
     },
     {
-      "active": true,
-      "title": "",
-      "author": "イオタエイト",
-      "description": "",
-      "vertical": false,
-      "rev": "419f8006-6cfb-4e5d-b854-861536006ab2:2026-12-19T17:13:29.760Z",
-      "frames": 48,
-      "cols": 7,
-      "rows": 7,
-      "fps": 4.8
+      "active": false
     },
     {
       "active": false
